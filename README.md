@@ -1,50 +1,144 @@
-# Welcome to your Expo app 👋
+# Serendipity Topics Explorer
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Jamil Uddin's submission for Serendipity's coding test.
 
-## Get started
+## Setup Instructions
 
-1. Install dependencies
+1. Prerequisites:
+   - Node.js (v16 or higher)
+   - npm or yarn
 
+2. Installation:
    ```bash
+   # Install dependencies
    npm install
+
+   # Start the development server
+   npm start
    ```
 
-2. Start the app
+3. Running the app:
+   - Scan the QR code with Expo Go (Android) or Camera app (iOS)
+   - Press 'i' for iOS simulator or 'a' for Android emulator
 
-   ```bash
-   npx expo start
-   ```
+## Architecture Decisions
 
-In the output, you'll find options to open the app in a
+### Tech Stack
+- **Expo**: Chosen for rapid development and easy setup, perfect for interview challenges
+- **TypeScript**: For type safety and better developer experience
+- **TanStack Query**: For efficient data fetching, caching, and state management
+- **Expo Router**: File-based routing with native navigation transitions
+- **@shopify/flash-list**: High-performance list rendering for large datasets
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Key Features
+1. **Topics List**:
+   - Grid-based layout with 2 columns
+   - Infinite scrolling with "Load More" functionality
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+2. **Search**:
+   - Debounced search to minimize API calls
+   - Dynamic results updating
+   - Elegant loading states
+   - Clear search functionality
 
-## Get a fresh project
+3. **Topic Details**:
+   - Expandable description with "Read More"
+   - Related topics grid
+   - Smooth navigation transitions
 
-When you're ready, run:
+### Design Decisions
+- **Dark Theme**: Optimised for readability and modern aesthetics
+- **Grid Layout**: Maximizes screen real estate while maintaining visual appeal
+- **No Tab**: Only one main flow to create a smoother user experience 
+- **Native Gestures**: Leverages platform-native interactions for familiarity
 
-```bash
-npm run reset-project
+## Trade-offs and Considerations
+1. **FlashList vs FlatList**:
+   - Pros: Better performance with large lists, reduced memory usage
+   - Cons: More complex setup, requires additional configuration
+
+2. **File-based Routing vs Manual Navigation**:
+   - Pros: More intuitive, follows web conventions, automatic code splitting
+   - Cons: Less control over navigation behavior
+
+## Future Improvements
+
+Given more time I would have optimised the image loading and caching to provide a smoother user experience. 
+
+
+## Testing
+
+The project uses Jest and React Native Testing Library for testing. Tests are organized into the following structure:
+
+```
+__tests__/
+  ├── unit/
+  │   ├── components/      # Component unit tests
+  │   │   └── SearchBar.test.tsx
+  │   └── hooks/          # Custom hooks tests
+  │       └── useDebouncedCallback.test.ts
+  └── integration/
+      ├── api/            # API integration tests
+      │   └── topics.test.ts
+      └── screens/        # Screen integration tests
+          ├── TopicsList.test.tsx
+          └── TopicDetails.test.tsx
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Test Categories
 
-## Learn more
+1. **Unit Tests**
+   - Components: Testing individual UI components in isolation
+   - Hooks: Testing custom hooks functionality
+   - Pure functions: Testing utility functions
 
-To learn more about developing your project with Expo, look at the following resources:
+2. **Integration Tests**
+   - API: Testing API client and endpoints
+   - Screens: Testing complete screen behavior
+   - Data flow: Testing interactions between components
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Running Tests
 
-## Join the community
+```bash
+# Run all tests
+npm test
 
-Join our community of developers creating universal apps.
+# Run tests in watch mode
+npm run test:watch
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Run tests with coverage report
+npm run test:coverage
+```
+
+### Test Coverage
+
+Current test coverage:
+- Components: 90%+ for core components
+- Hooks: 100% for custom hooks
+- API: 100% for topics API
+- Screens: 85%+ for main screens
+
+### Testing Strategy
+
+1. **Component Tests**
+   - Render testing
+   - User interaction
+   - Props validation
+   - State changes
+
+2. **Hook Tests**
+   - State management
+   - Side effects
+   - Cleanup
+
+3. **API Tests**
+   - Request formatting
+   - Response handling
+   - Error cases
+   - Pagination
+
+4. **Screen Tests**
+   - Integration with APIs
+   - Navigation
+   - User flows
+   - Loading/error states

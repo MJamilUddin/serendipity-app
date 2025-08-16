@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1754356798380" clover="3.2.0">
+  <project timestamp="1754356798380" name="All files">
+    <metrics statements="149" coveredstatements="65" conditionals="89" coveredconditionals="47" methods="41" coveredmethods="21" elements="279" coveredelements="133" complexity="0" loc="149" ncloc="149" packages="9" files="20" classes="20"/>
+    <package name="SerendipityApp">
+      <metrics statements="4" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="eslint.config.js" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/eslint.config.js">
+        <metrics statements="3" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="2" count="0" type="stmt"/>
+        <line num="3" count="0" type="stmt"/>
+        <line num="5" count="0" type="stmt"/>
+      </file>
+      <file name="expo-env.d.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/expo-env.d.ts">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+      <file name="jest.config.js" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/jest.config.js">
+        <metrics statements="1" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="1" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="SerendipityApp..expo.types">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="router.d.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/.expo/types/router.d.ts">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+    </package>
+    <package name="SerendipityApp.app">
+      <metrics statements="37" coveredstatements="27" conditionals="28" coveredconditionals="22" methods="16" coveredmethods="8"/>
+      <file name="+not-found.tsx" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/app/+not-found.tsx">
+        <metrics statements="2" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="21" count="0" type="stmt"/>
+      </file>
+      <file name="_layout.tsx" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/app/_layout.tsx">
+        <metrics statements="2" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="6" count="0" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+      </file>
+      <file name="index.tsx" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/app/index.tsx">
+        <metrics statements="33" coveredstatements="27" conditionals="28" coveredconditionals="22" methods="14" coveredmethods="8"/>
+        <line num="19" count="15" type="stmt"/>
+        <line num="20" count="15" type="stmt"/>
+        <line num="21" count="15" type="stmt"/>
+        <line num="22" count="15" type="stmt"/>
+        <line num="24" count="15" type="stmt"/>
+        <line num="25" count="15" type="stmt"/>
+        <line num="26" count="15" type="stmt"/>
+        <line num="27" count="15" type="stmt"/>
+        <line num="28" count="15" type="stmt"/>
+        <line num="30" count="15" type="stmt"/>
+        <line num="31" count="2" type="stmt"/>
+        <line num="34" count="15" type="stmt"/>
+        <line num="36" count="0" type="stmt"/>
+        <line num="48" count="15" type="stmt"/>
+        <line num="52" count="0" type="stmt"/>
+        <line num="54" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="58" count="15" type="cond" truecount="2" falsecount="0"/>
+        <line num="59" count="15" type="cond" truecount="4" falsecount="0"/>
+        <line num="61" count="15" type="stmt"/>
+        <line num="62" count="2" type="stmt"/>
+        <line num="65" count="15" type="stmt"/>
+        <line num="66" count="0" type="stmt"/>
+        <line num="69" count="15" type="stmt"/>
+        <line num="70" count="11" type="cond" truecount="4" falsecount="0"/>
+        <line num="72" count="2" type="stmt"/>
+        <line num="74" count="2" type="stmt"/>
+        <line num="75" count="2" type="stmt"/>
+        <line num="89" count="15" type="stmt"/>
+        <line num="90" count="32" type="stmt"/>
+        <line num="91" count="0" type="stmt"/>
+        <line num="114" count="15" type="stmt"/>
+        <line num="145" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="154" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="SerendipityApp.app.src.api">
+      <metrics statements="15" coveredstatements="11" conditionals="7" coveredconditionals="3" methods="5" coveredmethods="3"/>
+      <file name="client.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/app/src/api/client.ts">
+        <metrics statements="8" coveredstatements="4" conditionals="2" coveredconditionals="0" methods="2" coveredmethods="0"/>
+        <line num="3" count="5" type="stmt"/>
+        <line num="4" count="5" type="stmt"/>
+        <line num="6" count="5" type="stmt"/>
+        <line num="14" count="5" type="stmt"/>
+        <line num="15" count="0" type="stmt"/>
+        <line num="17" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="18" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+      </file>
+      <file name="topics.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/app/src/api/topics.ts">
+        <metrics statements="7" coveredstatements="7" conditionals="5" coveredconditionals="3" methods="3" coveredmethods="3"/>
+        <line num="5" count="5" type="stmt"/>
+        <line num="11" count="2" type="stmt"/>
+        <line num="15" count="2" type="stmt"/>
+        <line num="23" count="2" type="stmt"/>
+        <line num="26" count="2" type="stmt"/>
+        <line num="30" count="2" type="stmt"/>
+        <line num="31" count="1" type="stmt"/>
+      </file>
+      <file name="types.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/app/src/api/types.ts">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+    </package>
+    <package name="SerendipityApp.app.topic">
+      <metrics statements="13" coveredstatements="12" conditionals="15" coveredconditionals="15" methods="6" coveredmethods="5"/>
+      <file name="[id].tsx" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/app/topic/[id].tsx">
+        <metrics statements="13" coveredstatements="12" conditionals="15" coveredconditionals="15" methods="6" coveredmethods="5"/>
+        <line num="11" count="18" type="stmt"/>
+        <line num="12" count="18" type="stmt"/>
+        <line num="13" count="18" type="stmt"/>
+        <line num="15" count="18" type="stmt"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="20" count="18" type="stmt"/>
+        <line num="21" count="4" type="stmt"/>
+        <line num="24" count="18" type="stmt"/>
+        <line num="25" count="28" type="stmt"/>
+        <line num="28" count="2" type="stmt"/>
+        <line num="43" count="18" type="stmt"/>
+        <line num="114" count="2" type="stmt"/>
+        <line num="126" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="SerendipityApp.components">
+      <metrics statements="15" coveredstatements="9" conditionals="17" coveredconditionals="5" methods="5" coveredmethods="2"/>
+      <file name="SearchBar.tsx" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/components/SearchBar.tsx">
+        <metrics statements="10" coveredstatements="9" conditionals="6" coveredconditionals="5" methods="3" coveredmethods="2"/>
+        <line num="12" count="27" type="stmt"/>
+        <line num="14" count="27" type="stmt"/>
+        <line num="15" count="8" type="stmt"/>
+        <line num="16" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="17" count="2" type="stmt"/>
+        <line num="19" count="6" type="stmt"/>
+        <line num="23" count="27" type="cond" truecount="1" falsecount="1"/>
+        <line num="25" count="27" type="stmt"/>
+        <line num="41" count="0" type="stmt"/>
+        <line num="49" count="4" type="stmt"/>
+      </file>
+      <file name="ThemedText.tsx" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/components/ThemedText.tsx">
+        <metrics statements="3" coveredstatements="0" conditionals="11" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="18" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+        <line num="36" count="0" type="stmt"/>
+      </file>
+      <file name="ThemedView.tsx" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/components/ThemedView.tsx">
+        <metrics statements="2" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="13" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="SerendipityApp.constants">
+      <metrics statements="3" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="Colors.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/constants/Colors.ts">
+        <metrics statements="3" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="6" count="0" type="stmt"/>
+        <line num="7" count="0" type="stmt"/>
+        <line num="9" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="SerendipityApp.hooks">
+      <metrics statements="18" coveredstatements="6" conditionals="8" coveredconditionals="2" methods="6" coveredmethods="3"/>
+      <file name="useColorScheme.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/hooks/useColorScheme.ts">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+      <file name="useColorScheme.web.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/hooks/useColorScheme.web.ts">
+        <metrics statements="7" coveredstatements="0" conditionals="2" coveredconditionals="0" methods="2" coveredmethods="0"/>
+        <line num="8" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="14" count="0" type="stmt"/>
+        <line num="16" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+      </file>
+      <file name="useDebouncedCallback.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/hooks/useDebouncedCallback.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
+        <line num="7" count="19" type="stmt"/>
+        <line num="9" count="19" type="stmt"/>
+        <line num="11" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="6" type="stmt"/>
+        <line num="15" count="12" type="stmt"/>
+        <line num="16" count="6" type="stmt"/>
+      </file>
+      <file name="useThemeColor.ts" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/hooks/useThemeColor.ts">
+        <metrics statements="5" coveredstatements="0" conditionals="4" coveredconditionals="0" methods="1" coveredmethods="0"/>
+        <line num="13" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="14" count="0" type="stmt"/>
+        <line num="16" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+      </file>
+    </package>
+    <package name="SerendipityApp.scripts">
+      <metrics statements="44" coveredstatements="0" conditionals="14" coveredconditionals="0" methods="3" coveredmethods="0"/>
+      <file name="reset-project.js" path="/Users/jamil/Desktop/serendipity-ai/SerendipityApp/scripts/reset-project.js">
+        <metrics statements="44" coveredstatements="0" conditionals="14" coveredconditionals="0" methods="3" coveredmethods="0"/>
+        <line num="9" count="0" type="stmt"/>
+        <line num="10" count="0" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="13" count="0" type="stmt"/>
+        <line num="14" count="0" type="stmt"/>
+        <line num="15" count="0" type="stmt"/>
+        <line num="16" count="0" type="stmt"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+        <line num="36" count="0" type="stmt"/>
+        <line num="43" count="0" type="stmt"/>
+        <line num="48" count="0" type="stmt"/>
+        <line num="49" count="0" type="stmt"/>
+        <line num="50" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="52" count="0" type="stmt"/>
+        <line num="53" count="0" type="stmt"/>
+        <line num="57" count="0" type="stmt"/>
+        <line num="58" count="0" type="stmt"/>
+        <line num="59" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="60" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="61" count="0" type="stmt"/>
+        <line num="62" count="0" type="stmt"/>
+        <line num="63" count="0" type="stmt"/>
+        <line num="65" count="0" type="stmt"/>
+        <line num="66" count="0" type="stmt"/>
+        <line num="69" count="0" type="stmt"/>
+        <line num="74" count="0" type="stmt"/>
+        <line num="75" count="0" type="stmt"/>
+        <line num="76" count="0" type="stmt"/>
+        <line num="79" count="0" type="stmt"/>
+        <line num="80" count="0" type="stmt"/>
+        <line num="81" count="0" type="stmt"/>
+        <line num="84" count="0" type="stmt"/>
+        <line num="85" count="0" type="stmt"/>
+        <line num="86" count="0" type="stmt"/>
+        <line num="88" count="0" type="stmt"/>
+        <line num="89" count="0" type="stmt"/>
+        <line num="97" count="0" type="stmt"/>
+        <line num="101" count="0" type="stmt"/>
+        <line num="104" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="105" count="0" type="cond" truecount="0" falsecount="4"/>
+        <line num="106" count="0" type="stmt"/>
+        <line num="108" count="0" type="stmt"/>
+        <line num="109" count="0" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
